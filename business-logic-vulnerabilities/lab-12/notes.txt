@@ -1,0 +1,5 @@
+Lab #12 - Bypassing access controls using email address parsing discrepancies
+
+Target Goal - Exploit email parser discrepancy to register an account and delete the user Carlos.
+
+Analysis:
